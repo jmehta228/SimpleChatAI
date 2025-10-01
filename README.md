@@ -31,12 +31,12 @@ This project demonstrates how to integrate a conversational AI model with memory
 
 ## 📂 Project Structure
 simple-chat-ai/
-├─ chat_gui.py # Streamlit app entry point
-├─ db_memory.py # SQLite conversation storage
-├─ auth.py # User login & registration
-├─ requirements.txt # Python dependencies
-├─ .env.example # Example env vars
-└─ README.md # Project documentation
+- chat_gui.py # Streamlit app entry point
+- db_memory.py # SQLite conversation storage
+- auth.py # User login & registration
+- requirements.txt # Python dependencies
+- .env
+- README.md # Project documentation
 
 ---
 
